@@ -1,0 +1,27 @@
+{
+  "name": "algolens",
+  "version": "1.0.0",
+  "description": "Pay-per-request Algorand chain data API for the Global x402 Challenge",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@hono/node-server": "^1.19.9",
+    "@x402/avm": "^2.11.0",
+    "@x402/core": "^2.11.0",
+    "@x402/hono": "^2.11.0",
+    "algosdk": "^3.6.0",
+    "dotenv": "^17.3.1",
+    "hono": "^4.12.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
